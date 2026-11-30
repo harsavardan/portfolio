@@ -1,4 +1,23 @@
 (() => {
+  const themeBtn = document.getElementById('theme-btn');
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+
+  const applyTheme = theme => {
+    const dark = theme === 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    themeBtn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+    themeBtn.setAttribute('aria-pressed', dark);
+    themeBtn.textContent = dark ? '☀' : '◐';
+    if (themeColor) themeColor.setAttribute('content', dark ? '#000000' : '#FFFFFF');
+  };
+
+  applyTheme(document.documentElement.dataset.theme || 'light');
+  themeBtn.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    try { localStorage.setItem('theme', next); } catch (_) {}
+  });
+
   const btn = document.getElementById('menu-btn');
   const nav = document.getElementById('nav');
   btn.addEventListener('click', () => {

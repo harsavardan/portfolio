@@ -8,13 +8,18 @@
 <meta property="og:title" content="About | Harsavardan B">
 <meta property="og:description" content="Software developer, open to roles in Chennai and Bengaluru.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#F6F3EE">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232B2A28'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' text-anchor='middle' fill='%23F6F3EE'%3EH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script>document.documentElement.classList.add('js')</script>
+<script>
+  try {
+    if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+  } catch (_) {}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,7 +27,6 @@
 <header class="site-header">
   <div class="container bar">
     <a class="brand" href="index.html">Harsavardan B</a>
-    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Primary">
       <ul>
         <li><a href="about.html" aria-current="page">About</a></li>
@@ -31,6 +35,10 @@
         <li><a class="nav-cta" href="Harsavardan_B_Resume.pdf" download>Resume</a></li>
       </ul>
     </nav>
+    <div class="header-actions">
+      <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark theme" title="Switch theme">◐</button>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
   </div>
 </header>
 
