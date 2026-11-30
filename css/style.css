@@ -117,16 +117,21 @@ span.todo{display:inline;padding:1px 6px;margin-left:4px}
 @media(max-width:800px){.car-now{grid-template-columns:1fr}}
 .kicker{color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-top:18px}
 .car-now h3{font-size:1.7rem;margin:4px 0 0}
-.care{list-style:none;padding:0;max-width:38em}
-.care li{padding:14px 0;border-top:1px solid var(--line)}
-.care li:last-child{border-bottom:1px solid var(--line)}
-.care b{font-weight:500}
+.care{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:none;margin-top:24px!important}
+@media(max-width:640px){.care{grid-template-columns:1fr}}
+.care-card{padding:18px;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.care-card b{display:block;font-weight:500;margin-bottom:6px}
+.care-card p{font-size:.92rem;line-height:1.55}
 .shots,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px!important}
 @media(max-width:700px){.shots,.gallery{grid-template-columns:1fr}}
-.dream{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;max-width:40em}
-@media(max-width:560px){.dream{grid-template-columns:1fr}}
-.dream li{padding:14px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.dream b{font-family:var(--serif);font-weight:400;font-size:1.15rem}
+.shots{grid-template-columns:1fr;max-width:38em}
+.dream{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px!important}
+@media(max-width:640px){.dream{grid-template-columns:1fr}}
+.dream-card{overflow:hidden;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.dream-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
+.dream-card-body{padding:18px}
+.dream-card-body h3{font-size:1.25rem;margin-bottom:8px}
+.dream-card-body p{font-size:.92rem;line-height:1.55}
 
 /* photos */
 .photo{position:relative;background:var(--soft);border:1px dashed var(--line);border-radius:2px;aspect-ratio:4/3;overflow:hidden}
