@@ -76,13 +76,11 @@
         <div>
           <p class="label">Software Engineer</p>
           <h1>Harsavardan Bharanedharan</h1>
-          <p class="lead">Software engineer with five years of experience across Android, device software, system
-            performance and generative AI. At Samsung R&amp;D India I led the MapView feature from scratch and built
-            memory-management and LLM diagnostic tooling.</p>
-          <p class="status"><span class="dot" aria-hidden="true"></span>Open to opportunities in Chennai and Bengaluru
-          </p>
-          <p class="actions"><a class="link" href="#contact">Get in touch</a> <a class="link"
-              href="Harsavardan_B_Resume.pdf" download>Download resume</a></p>
+          <p class="lead">I’m passionate about building intelligent, scalable, and high-performance software solutions, with a strong interest in system optimization and Generative AI. I enjoy exploring complex problems, experimenting with emerging technologies, and turning ideas into impactful real-world applications.</p>
+          <div class="hero-actions">
+            <a class="hero-button" href="about.html">Know more about me</a>
+            <a class="hero-button hero-button-primary" href="Harsavardan_B_Resume.pdf" download>Download resume</a>
+          </div>
         </div>
         <figure class="photo portrait">
           <img src="images/profile.webp" alt="Harsavardan standing beside his black Hyundai Verna by a lake"
@@ -91,16 +89,16 @@
       </div>
     </section>
 
-    <div class="strip" aria-label="Focus areas">
+    <!-- <div class="strip" aria-label="Focus areas">
       <ul class="container">
         <li><b>Systems performance</b><span>Memory management, S-series devices</span></li>
         <li><b>Mobile and devices</b><span>Android, Kotlin, Tizen OS, C#/.NET</span></li>
         <li><b>Generative AI</b><span>LangChain, Azure OpenAI, RAG</span></li>
       </ul>
-    </div>
+    </div> -->
 
     <!-- ABOUT (summary) -->
-    <section class="sec" id="about">
+    <!-- <section class="sec" id="about">
       <div class="container grid">
         <h2 class="label">About</h2>
         <div class="body reveal">
@@ -108,10 +106,10 @@
             phone to the service and data behind it.</p>
           <p>I’m technically thorough, I stay positive when problems get difficult, and I take responsibility for
             delivering what I commit to. Outside work I cook, travel, spend time with family and look after my car.</p>
-          <p><a class="link" href="about.html">More about me, especially cars</a></p>
+         
         </div>
       </div>
-    </section>
+    </section> -->
 
     <!-- EXPERIENCE -->
     <section class="sec alt" id="experience">
@@ -227,22 +225,35 @@
           <ul class="projects">
             <li class="reveal">
               <div class="p-head">
-                <h3>Proactive Reclaimer</h3><span class="mono">Systems</span>
+                <h3>Proactive Reclaimer</h3>
               </div>
               <p class="role">Senior Engineer, Samsung R&amp;D India</p>
-              <p>Integrated a proactive reclaimer into a CPU-aware memory management system for S-series devices, with
-                AI-driven predictive reclamation workflows in Python.</p>
+              <p>Optimized RAM, improved multitasking, and enhanced performance across S26, Z-series, and Fold devices.</p>
               <p class="impact"><b>Impact</b>Freed 50 to 100 MB of memory across production workloads.</p>
               <ul class="tags mono">
+                 <li>Java</li>
                 <li>Python</li>
                 <li>C/C++</li>
                 <li>Memory management</li>
               </ul>
             </li>
-
+                           <li class="reveal">
+              <div class="p-head">
+                <h3>File Cache Reclamation</h3>
+              </div>
+              <p class="role">Senior Engineer, Samsung R&amp;D India</p>
+              <p>Freed 100MB memory, reduced CPU load, improved responsiveness and system efficiency.</p>
+              <p class="impact"><b>Impact</b>Fewer hallucinations, with token cost and inference latency optimised.</p>
+              <ul class="tags mono">
+                <li>LangChain</li>
+                <li>Azure OpenAI</li>
+                <li>Azure AI Search</li>
+                <li>Python</li>
+              </ul>
+            </li>
             <li class="reveal">
               <div class="p-head">
-                <h3>GenAI memory diagnostics</h3><span class="mono">AI</span>
+                <h3>GenAI memory diagnostics</h3>
               </div>
               <p class="role">Senior Engineer, Samsung R&amp;D India</p>
               <p>Built LLM pipelines that ground memory telemetry analysis in internal system data using retrieval over
@@ -257,12 +268,10 @@
             </li>
             <li class="reveal">
               <div class="p-head">
-                <h3>MapView</h3><span class="mono">Mobile</span>
+                <h3>MapView</h3>
               </div>
               <p class="role">Led development end to end, Samsung R&amp;D India</p>
-              <p>Built the feature from scratch for DA devices on Tizen OS, covering location-based visualisation and
-                interaction with connected devices. I worked across the Kotlin client, SmartThings services and C#
-                microservices.</p>
+              <p>Enabled seamless appliance discovery, location-based mapping, and real-time status synchronization across SmartThings-connected devices.</p>
               <p class="impact"><b>Impact</b>Device mapping, discovery and status synchronisation.</p>
               <ul class="tags mono">
                 <li>Kotlin</li>
@@ -273,11 +282,10 @@
             </li>
             <li class="reveal">
               <div class="p-head">
-                <h3>SmartThings Android app</h3><span class="mono">Mobile</span>
+                <h3>SmartThings Android app</h3>
               </div>
               <p class="role">Engineer, Samsung R&amp;D India</p>
-              <p>Improved the app and moved legacy Java code to Kotlin for readability, maintainability and performance.
-              </p>
+              <p>Delivered 45+ UX enhancements, modernized architecture, and improved Android app maintainability.              </p>
               <p class="impact"><b>Impact</b>45+ UX improvements across key features.</p>
               <ul class="tags mono">
                 <li>Kotlin</li>
@@ -285,21 +293,7 @@
                 <li>Android</li>
                 <li>MVVM</li>
               </ul>
-                          <li class="reveal">
-              <div class="p-head">
-                <h3>File Cache Reclamation</h3><span class="mono">AI</span>
-              </div>
-              <p class="role">Senior Engineer, Samsung R&amp;D India</p>
-              <p>Built LLM pipelines that ground memory telemetry analysis in internal system data using retrieval over
-                Azure AI Search, with multi-step prompts for anomaly triage.</p>
-              <p class="impact"><b>Impact</b>Fewer hallucinations, with token cost and inference latency optimised.</p>
-              <ul class="tags mono">
-                <li>LangChain</li>
-                <li>Azure OpenAI</li>
-                <li>Azure AI Search</li>
-                <li>Python</li>
-              </ul>
-            </li>
+           
             </li>
           </ul>
         </div>
