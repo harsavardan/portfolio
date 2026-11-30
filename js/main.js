@@ -7,7 +7,6 @@
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
     themeBtn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
     themeBtn.setAttribute('aria-pressed', dark);
-    themeBtn.textContent = dark ? '☀' : '◐';
     if (themeColor) themeColor.setAttribute('content', dark ? '#000000' : '#FFFFFF');
   };
 
@@ -50,7 +49,7 @@
   const links = [...nav.querySelectorAll('a')];
   const map = new Map(links.filter(a => a.getAttribute('href').includes('#')).map(a => [a.getAttribute('href').split('#')[1], a]));
   if (map.has('experience')) map.set('work', map.get('experience'));
-  if ('IntersectionObserver' in window) {
+  if ('IntersectionObserver' in window && !nav.querySelector('[aria-current]')) {
     const so = new IntersectionObserver(es => es.forEach(x => {
       const a = map.get(x.target.id);
       if (a && x.isIntersecting) { links.forEach(l => l.classList.remove('active')); a.classList.add('active'); }
