@@ -54,11 +54,24 @@ nav a:hover,nav a.active{color:var(--ink);border-bottom-color:var(--accent)}
 }
 
 /* hero */
-.hero{padding:clamp(48px,8vw,96px) 0 clamp(40px,6vw,72px)}
-.hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(32px,6vw,80px);align-items:end}
-@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:320px}}
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(40px,6vw,72px);overflow:hidden}
+.hero-grid{position:relative;isolation:isolate;display:block;min-height:420px}
+.hero-grid>div{position:relative;z-index:1;width:45%;max-width:660px}
+.hero-grid .portrait{position:absolute;z-index:-1;inset:0 0 0 auto;width:48%;max-width:none;aspect-ratio:auto;border:0;border-radius:0}
+.hero-grid .portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg),color-mix(in srgb,var(--bg) 70%,transparent) 35%,transparent)}
+.hero-grid .portrait img{object-position:center 42%}
+@media(max-width:1000px){
+  .hero{padding:28px 0 24px}
+  .hero-grid{min-height:0}
+  .hero-grid>div{width:auto;max-width:660px}
+  .hero-grid .portrait{inset:0;width:100%}
+  .hero-grid .portrait img{opacity:.4}
+  .hero-grid .portrait::after{background:color-mix(in srgb,var(--bg) 86%,transparent)}
+  .hero-actions{margin-top:20px}
+}
 .hero h1{font-size:clamp(2.4rem,6vw,4rem);margin:16px 0 22px}
 .lead{font-size:1.2rem;max-width:30em;color:var(--muted)}
+.hero .label,.hero .lead{color:var(--ink)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .hero-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border:1px solid var(--ink);border-radius:2px;text-decoration:none;font-size:.9rem;transition:background .2s,color .2s}
 .hero-button:hover{background:var(--ink);color:var(--bg)}
@@ -198,11 +211,10 @@ span.todo{display:inline;padding:1px 6px;margin-left:4px}
 @media(max-width:420px){
   :root{--gutter:16px}
   .brand{font-size:.95rem}
-  .hero{padding-top:40px}
-  .hero h1{font-size:clamp(2.25rem,12vw,3rem)}
-  .lead{font-size:1.05rem}
+  .hero{padding-top:28px}
+  .hero h1{font-size:clamp(2rem,9vw,2.5rem);margin:12px 0 16px}
+  .lead{font-size:1rem}
   .grid{gap:16px}
-  .hero-grid{gap:24px}
   .strip li{padding:16px 0}
   .status{font-size:.875rem}
 }
